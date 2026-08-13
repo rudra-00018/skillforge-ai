@@ -27,7 +27,7 @@ const getGeminiClient = () => {
     apiKey: apiKey || '',
     httpOptions: {
       headers: {
-        'User-Agent': 'aistudio-build',
+        'User-Agent': 'SkillForge-AI/1.0',
       },
     },
   });
