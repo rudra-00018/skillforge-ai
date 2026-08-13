@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge AI",
+  "description": "AI-powered career and learning mentor platform for personalized roadmaps, skill extraction, project recommendations, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
